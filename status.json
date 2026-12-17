@@ -1,21 +1,21 @@
 {
-  "checked_at": "2026-12-17T11:38:38+00:00",
+  "checked_at": "2026-12-17T21:11:02+00:00",
   "projects": [
     {
       "name": "Cambrian Rota",
-      "checked_at": "2026-12-17T11:38:38+00:00",
+      "checked_at": "2026-12-17T21:11:02+00:00",
       "ok": true,
-      "status": 0,
-      "update_count": 78,
-      "last_updated": "2026-12-17T11:38:38+00:00"
+      "status": 1,
+      "update_count": 79,
+      "last_updated": "2026-12-17T21:11:02+00:00"
     },
     {
       "name": "Cambrian TSR",
-      "checked_at": "2026-12-17T11:38:38+00:00",
+      "checked_at": "2026-12-17T21:11:02+00:00",
       "ok": true,
-      "status": 0,
-      "update_count": 78,
-      "last_updated": "2026-12-17T11:38:38+00:00"
+      "status": 1,
+      "update_count": 79,
+      "last_updated": "2026-12-17T21:11:02+00:00"
     }
   ]
 }
